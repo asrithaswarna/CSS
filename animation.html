@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <title>
+            Animation
+        </title>
+        <style>
+            .box
+            {
+                width: 120px;
+                height: 120px;
+                background-color: lightslategray;
+
+                animation-name: movebox;
+                animation-duration: 2s;
+                animation-iteration-count: infinite;
+            }
+            @keyframes movebox {
+                from{
+                    transform: translateX(200px);
+                }
+                to {
+                    transform: translateX(800px);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+    </body>
+</html>

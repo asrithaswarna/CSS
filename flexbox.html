@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <style>
+            .container{
+               display: flex;/*Enables flexbox. Flexbox activites only afer display.*/
+               justify-content: center;/*center items horizontally*/
+               align-items: center;/*Center items vertically*/
+               height: 200px;/*Height to see vertical centering*/
+                border: 2px solid black;/*Just to see the container*/
+            }/*flexbox deals with the outer boundary as well as elements. the blackline is a container.
+            */
+            .box{
+                width: 80px;
+                height: 80px;
+                background: lightblue;
+                text-align: center;/*Center text inside the box*/
+                line-height: 80px;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+        </div>
+    </body>
+</html>
